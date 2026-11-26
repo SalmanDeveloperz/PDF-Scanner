@@ -9,7 +9,7 @@ Official product website for **PDF Scanner - Document Scanner**, an Android prod
 
 ## Product facts represented
 
-- Version 6.3.0
+- Version 6.3
 - Updated August 27, 2026
 - Android 7.0 and up
 - 50,000,000+ downloads
